@@ -19,3 +19,12 @@
 - `requests` (`ArrayList<BorrowRequest>`): Holds pending borrow requests; `processBorrow()` uses `remove(0)` so the earliest request goes first.
 - `history` (`ArrayList<String>`): Logs borrow and return events; `showHistory()` prints from the end down to index `0` so the newest entry shows first.
 - `sortBooks()`: Uses Bubble Sort (`compareToIgnoreCase`) to order books alphabetically by title.
+
+##Algorithm Trace
+Let 'n' be the number of books in `books`.
+
+1. Add Book `1` (`"Noli Me Tangere"`, `"Jose Rizal"`) -> `books` has `[Noli Me Tangere]`.
+2. Add Book `2` (`"El Filibusterismo"`, `"Jose Rizal"`) -> `books` has `[Zebra Tales, El Filibusterismo]`.
+3. Request Borrow for Book `2` by `"Arnold"` -> `requests` has `[(2, "Arnold")]`.
+4. Process Borrow -> removes `(2, "Arnold")`, sets Book `2` to Borrowed, and adds `"Arnold borrowed El Filibusterismo"` to `history`.
+5. Sort Books -> compares `"Noli Me Tangere"` and `"El Filibusterismo"`, swaps them, and displays `[El Filibusterismo, Noli Me Tangere]`.
