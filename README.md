@@ -30,7 +30,7 @@ Let 'n' be the number of books in `books`.
 5. Sort Books -> compares `"Noli Me Tangere"` and `"El Filibusterismo"`, swaps them, and displays `[El Filibusterismo, Noli Me Tangere]`.
 
 ## Time and Space Complexity
-Let $n$ be the number of items in `books` (or `requests` / `history` for list scans):
+Let 'n'be the number of items in `books` (or `requests` / `history` for list scans):
 
 - **Add, Search, Request, Process, Return, Display, History:** $O(n)$ time and $O(1)$ auxiliary space per operation due to linear list scans or shifting at index `0`.
 - **Sort Books (Bubble Sort):** $O(n^2)$ time and $O(1)$ auxiliary space due to nested loops and in-place swaps.
