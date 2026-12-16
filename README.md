@@ -20,7 +20,7 @@
 - `history` (`ArrayList<String>`): Logs borrow and return events; `showHistory()` prints from the end down to index `0` so the newest entry shows first.
 - `sortBooks()`: Uses Bubble Sort (`compareToIgnoreCase`) to order books alphabetically by title.
 
-##Algorithm Trace
+## Algorithm Trace
 Let 'n' be the number of books in `books`.
 
 1. Add Book `1` (`"Noli Me Tangere"`, `"Jose Rizal"`) -> `books` has `[Noli Me Tangere]`.
