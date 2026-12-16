@@ -13,3 +13,9 @@
   - **Request / Process Borrow:** Adds a request for an existing book, then processes the oldest pending request first.
   - **Return Book:** Marks a borrowed book Available again and logs the return.
   - **View History:** Prints borrow and return records from newest to oldest.
+ 
+## Design
+- `books` (`ArrayList<Book>`): Stores catalog items and availability status.
+- `requests` (`ArrayList<BorrowRequest>`): Holds pending borrow requests; `processBorrow()` uses `remove(0)` so the earliest request goes first.
+- `history` (`ArrayList<String>`): Logs borrow and return events; `showHistory()` prints from the end down to index `0` so the newest entry shows first.
+- `sortBooks()`: Uses Bubble Sort (`compareToIgnoreCase`) to order books alphabetically by title.
