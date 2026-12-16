@@ -28,3 +28,9 @@ Let 'n' be the number of books in `books`.
 3. Request Borrow for Book `2` by `"Arnold"` -> `requests` has `[(2, "Arnold")]`.
 4. Process Borrow -> removes `(2, "Arnold")`, sets Book `2` to Borrowed, and adds `"Arnold borrowed El Filibusterismo"` to `history`.
 5. Sort Books -> compares `"Noli Me Tangere"` and `"El Filibusterismo"`, swaps them, and displays `[El Filibusterismo, Noli Me Tangere]`.
+
+## Time and Space Complexity
+Let $n$ be the number of items in `books` (or `requests` / `history` for list scans):
+
+- **Add, Search, Request, Process, Return, Display, History:** $O(n)$ time and $O(1)$ auxiliary space per operation due to linear list scans or shifting at index `0`.
+- **Sort Books (Bubble Sort):** $O(n^2)$ time and $O(1)$ auxiliary space due to nested loops and in-place swaps.
